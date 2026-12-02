@@ -47,11 +47,11 @@
   els.forEach(el => io.observe(el));
 })();
 
-/* ---------- 3. Live countdown to the ceremony (5:00 PM Central, May 7, 2027) ---------- */
+/* ---------- 3. Live countdown to the ceremony (5:00 PM Central, May 2, 2027) ---------- */
 (function countdown(){
   const box = document.getElementById('countdown');
   if(!box) return;
-  const target = new Date('2027-05-07T17:00:00-05:00').getTime();
+  const target = new Date('2027-05-02T17:00:00-05:00').getTime();
   const ids = ['days','hours','mins','secs'];
   const prev = {};
   function tick(){
